@@ -1,0 +1,20 @@
+{
+  "restaurant_name": "Calle Verde Taqueria",
+  "one_line_description": "Casual taco shop serving street-style tacos, burritos, bowls, chips and salsa, and fresh aguas frescas.",
+  "street_address": "719 North 25th Street",
+  "city": "Richmond",
+  "state": "VA",
+  "zip": "23223",
+  "phone": "(804) 555-3674",
+  "email": "hello@calleverdetaqueria.com",
+  "hours": {
+    "Monday": "Closed",
+    "Tuesday": "11:00 AM - 8:00 PM",
+    "Wednesday": "11:00 AM - 8:00 PM",
+    "Thursday": "11:00 AM - 8:00 PM",
+    "Friday": "11:00 AM - 9:00 PM",
+    "Saturday": "11:00 AM - 9:00 PM",
+    "Sunday": "12:00 PM - 7:00 PM"
+  },
+  "holiday_note": "Holiday hours may vary. Please call ahead before visiting on major holidays."
+}

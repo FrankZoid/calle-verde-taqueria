@@ -1,0 +1,9 @@
+{
+  "included": {
+    "online_ordering_link": "https://www.toasttab.com/calle-verde-taqueria/v3"
+  },
+  "excluded": [
+    "reservation_system_link"
+  ],
+  "note": "Use Order Online, but do not add Reserve a Table because no reservation link is provided."
+}

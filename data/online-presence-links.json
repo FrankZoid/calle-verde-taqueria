@@ -1,0 +1,12 @@
+{
+  "included": {
+    "yelp_profile_url": "https://www.yelp.com/biz/calle-verde-taqueria-richmond",
+    "facebook_page_url": "https://www.facebook.com/calleverdetaqueria"
+  },
+  "excluded": [
+    "google_maps_listing_url",
+    "tripadvisor_profile_url",
+    "instagram_handle"
+  ],
+  "note": "All URLs are sample placeholders. Wire them as provided, but do not attempt to visit or verify them."
+}
